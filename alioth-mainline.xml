@@ -11,10 +11,12 @@
 
   <remove-project name="android_device_mainline_qcom-common" />
   <remove-project name="android_hardware_mainline_qcom" />
+  <remove-project name="android_hardware_mainline_mm-radio" />
   <remove-project name="android_external_ModemManager" />
 
   <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
   <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" remote="alioth-mainline" />
+  <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
   <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
   <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" />
   <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-mainline-v7.4" />
