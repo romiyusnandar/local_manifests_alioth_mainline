@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+    Place this file alongside me-cafebabe-aosp-mainline/local_manifests (lineage-24.0)
+    in .repo/local_manifests/ when syncing LineageOS 24.0.
+  -->
+
+  <remote name="alioth-mainline"
+          fetch="https://github.com/romiyusnandar"
+          revision="lineage-24.0" />
+
+  <remove-project name="android_device_mainline_qcom-common" />
+  <remove-project name="android_hardware_mainline_common" />
+  <remove-project name="android_hardware_mainline_qcom" />
+  <remove-project name="android_hardware_mainline_mm-radio" />
+  <remove-project name="android_external_ModemManager" />
+
+  <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
+  <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" />
+  <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" remote="alioth-mainline" />
+  <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
+  <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
+  <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" />
+  <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4" />
+  <project path="hardware/xiaomi" name="Tsaritsa-Prjkt/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
+  <project path="hardware/dolby" name="android_hardware_dolby" remote="alioth-mainline" />
+  <project path="vendor/xiaomi/sm8250-common" name="android_vendor_xiaomi_sm8250-common" remote="alioth-mainline" />
+  <project path="vendor/lineage-priv/keys" name="vendor_priv_keys" remote="alioth-mainline" revision="main" />
+</manifest>
