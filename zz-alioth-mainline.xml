@@ -9,18 +9,24 @@
           fetch="https://github.com/romiyusnandar"
           revision="lineage-24.0" />
 
+  <remote name="mainline-kona"
+          fetch="https://github.com/mainline-kona"
+          revision="lineage-24.0" />
+
   <remove-project name="android_device_mainline_qcom-common" />
   <remove-project name="android_hardware_mainline_common" />
   <remove-project name="android_hardware_mainline_qcom" />
   <remove-project name="android_hardware_mainline_mm-radio" />
   <remove-project name="android_external_ModemManager" />
+  <remove-project name="android_external_drm_hwcomposer-upstream" />
 
   <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
-  <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" />
+  <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" revision="lineage-24.0-dev" />
   <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" remote="alioth-mainline" />
   <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
   <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
-  <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" />
+  <project path="external/drm_hwcomposer-upstream" name="android_external_drm_hwcomposer-upstream" remote="mainline-kona" />
+  <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" revision="lineage-24.0-dev" />
   <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4" />
   <project path="hardware/xiaomi" name="Tsaritsa-Prjkt/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
   <project path="hardware/dolby" name="android_hardware_dolby" remote="alioth-mainline" />
