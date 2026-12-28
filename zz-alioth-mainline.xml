@@ -19,6 +19,8 @@
   <remove-project name="android_hardware_mainline_mm-radio" />
   <remove-project name="android_external_ModemManager" />
   <remove-project name="android_external_drm_hwcomposer-upstream" />
+  <remove-project name="LineageOS/android_external_v4l2_codec2" />
+  <remove-project path="hardware/qcom-caf/sm8850/display/hal" />
 
   <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
   <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" revision="lineage-24.0-dev" />
@@ -27,6 +29,8 @@
   <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
   <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
   <project path="external/drm_hwcomposer-upstream" name="android_external_drm_hwcomposer-upstream" remote="mainline-kona" />
+  <project path="external/v4l2_codec2" name="android_external_v4l2_codec2" remote="mainline-kona" />
+  <project path="hardware/qcom-caf/sm8850/display/hal" name="android_hardware_qcom_display" remote="mainline-kona" revision="lineage-24.0-caf-sm8850" />
   <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" revision="lineage-24.0-dev" />
   <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4" />
   <project path="hardware/xiaomi" name="Tsaritsa-Prjkt/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
