@@ -19,6 +19,7 @@
   <remove-project name="android_hardware_mainline_mm-radio" />
   <remove-project name="android_external_ModemManager" />
   <remove-project name="android_external_drm_hwcomposer-upstream" />
+  <remove-project name="android_external_mesa" />
   <remove-project name="LineageOS/android_external_v4l2_codec2" />
   <remove-project path="hardware/qcom-caf/sm8850/display/hal" />
   <remove-project name="LineageOS/android_vendor_qcom_opensource_display-commonsys-intf" />
@@ -30,6 +31,7 @@
   <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
   <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
   <project path="external/drm_hwcomposer-upstream" name="android_external_drm_hwcomposer-upstream" remote="mainline-kona" />
+  <project path="external/mesa" name="android_external_mesa" remote="mainline-kona" />
   <project path="external/v4l2_codec2" name="android_external_v4l2_codec2" remote="mainline-kona" />
   <project path="hardware/qcom-caf/sm8850/display/hal" name="android_hardware_qcom_display" remote="mainline-kona" revision="lineage-24.0-caf-sm8850" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_display-commonsys-intf" remote="mainline-kona" />
