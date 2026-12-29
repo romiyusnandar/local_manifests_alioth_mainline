@@ -6,8 +6,11 @@
   -->
 
   <remote name="alioth-mainline"
-          fetch="https://github.com/romiyusnandar"
+          fetch="https://github.com/alioth-mainline"
           revision="lineage-24.0" />
+
+  <remote name="romiyusnandar"
+          fetch="https://github.com/romiyusnandar" />
 
   <remote name="mainline-kona"
           fetch="https://github.com/mainline-kona"
@@ -48,5 +51,5 @@
   <project path="hardware/dolby" name="android_hardware_dolby" remote="alioth-mainline" />
   <project path="vendor/xiaomi/alioth" name="TheMuppets/proprietary_vendor_xiaomi_alioth" remote="github" revision="lineage-24.0" />
   <project path="vendor/xiaomi/sm8250-common" name="android_vendor_xiaomi_sm8250-common" remote="alioth-mainline" />
-  <project path="vendor/lineage-priv/keys" name="vendor_priv_keys" remote="alioth-mainline" revision="main" />
+  <project path="vendor/lineage-priv/keys" name="vendor_priv_keys" remote="romiyusnandar" revision="main" />
 </manifest>
