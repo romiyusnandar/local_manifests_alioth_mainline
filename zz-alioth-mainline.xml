@@ -28,6 +28,7 @@
   <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" />
   <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" remote="alioth-mainline" />
   <project path="hardware/mainline/qcom-experimental" name="android_hardware_mainline_qcom-experimental" remote="mainline-kona" />
+  <project path="hardware/mainline/xiaomi" name="android_hardware_mainline_xiaomi" remote="alioth-mainline" />
   <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
   <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
   <project path="external/drm_hwcomposer-upstream" name="android_external_drm_hwcomposer-upstream" remote="mainline-kona" />
