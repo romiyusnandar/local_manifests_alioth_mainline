@@ -49,7 +49,7 @@
   <project path="vendor/qcom/opensource/camera-kernel" name="android_vendor_qcom_opensource_camera-kernel" remote="alioth-mainline" revision="alioth-7.4" />
   <project path="hardware/xiaomi" name="Tsaritsa-Prjkt/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
   <project path="hardware/dolby" name="android_hardware_dolby" remote="alioth-mainline" />
-  <project path="vendor/xiaomi/alioth" name="TheMuppets/proprietary_vendor_xiaomi_alioth" remote="github" revision="lineage-24.0" />
+  <project path="vendor/xiaomi/alioth" name="android_vendor_xiaomi_alioth" remote="alioth-mainline" />
   <project path="vendor/xiaomi/sm8250-common" name="android_vendor_xiaomi_sm8250-common" remote="alioth-mainline" />
   <project path="vendor/lineage-priv/keys" name="vendor_priv_keys" remote="romiyusnandar" revision="main" />
 </manifest>
