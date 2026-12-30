@@ -31,6 +31,7 @@
   <remove-project path="hardware/qcom-caf/sm8850/display/hal" />
   <remove-project path="vendor/qcom/opensource/commonsys-intf/display" />
   <remove-project path="vendor/mainline" />
+  <remove-project path="device/apple/snowcastle" />
 
   <project path="vendor/mainline" name="android_vendor_mainline" remote="alioth-mainline" revision="shinkai_qpr2" />
 
