@@ -22,6 +22,7 @@
   <remove-project name="android_device_mainline_qcom-common" />
   <remove-project name="android_hardware_mainline_common" />
   <remove-project name="android_hardware_mainline_qcom" />
+  <remove-project path="hardware/mainline/qcom-experimental" />
   <remove-project name="android_hardware_mainline_mm-radio" />
   <remove-project name="android_external_ModemManager" />
   <remove-project name="android_external_drm_hwcomposer-upstream" />
