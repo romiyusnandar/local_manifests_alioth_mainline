@@ -43,8 +43,6 @@
   <project path="hardware/qcom-caf/sm8850/display/hal" name="android_hardware_qcom_display" remote="mainline-kona" revision="lineage-24.0-caf-sm8850" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_display-commonsys-intf" remote="mainline-kona" />
   <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" />
-  <project path="device/xiaomi/alioth-miuicamera" name="android_device_xiaomi_alioth-miuicamera" remote="alioth-mainline" revision="lineage-24.0-mainline" />
-  <project path="vendor/xiaomi/alioth-miuicamera" name="skenakun/android_vendor_xiaomi_alioth-miuicamera" remote="gitea" revision="lineage-24.0" />
   <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4" />
   <project path="vendor/qcom/opensource/camera-kernel" name="android_vendor_qcom_opensource_camera-kernel" remote="alioth-mainline" revision="alioth-7.4" />
   <project path="hardware/xiaomi" name="Tsaritsa-Prjkt/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
