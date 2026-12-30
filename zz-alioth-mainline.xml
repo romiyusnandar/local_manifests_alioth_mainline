@@ -47,6 +47,7 @@
   <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4" />
   <project path="vendor/qcom/opensource/camera-kernel" name="android_vendor_qcom_opensource_camera-kernel" remote="alioth-mainline" revision="alioth-7.4" />
   <project path="hardware/xiaomi" name="Tsaritsa-Prjkt/android_hardware_xiaomi" remote="github" revision="lineage-24.2" />
+  <project path="hardware/lineage/generic-ims" name="android_hardware_lineage_generic-ims" remote="Mainline-dep-LineageOS" />
   <project path="hardware/dolby" name="android_hardware_dolby" remote="alioth-mainline" />
   <project path="vendor/xiaomi/alioth" name="android_vendor_xiaomi_alioth" remote="alioth-mainline" />
   <project path="vendor/xiaomi/sm8250-common" name="android_vendor_xiaomi_sm8250-common" remote="alioth-mainline" />
