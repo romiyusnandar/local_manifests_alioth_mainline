@@ -27,6 +27,7 @@
   <remove-project path="external/mainline-hw-deps/ModemManager" />
   <remove-project path="external/drm_hwcomposer-upstream" />
   <remove-project path="external/mesa" />
+  <remove-project path="external/mesa3d" />
   <remove-project path="external/v4l2_codec2" />
   <remove-project path="hardware/qcom-caf/sm8850/display/hal" />
   <remove-project path="vendor/qcom/opensource/commonsys-intf/display" />
