@@ -30,6 +30,9 @@
   <remove-project path="external/v4l2_codec2" />
   <remove-project path="hardware/qcom-caf/sm8850/display/hal" />
   <remove-project path="vendor/qcom/opensource/commonsys-intf/display" />
+  <remove-project path="vendor/mainline" />
+
+  <project path="vendor/mainline" name="android_vendor_mainline" remote="alioth-mainline" revision="shinkai_qpr2" />
 
   <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
   <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" />
