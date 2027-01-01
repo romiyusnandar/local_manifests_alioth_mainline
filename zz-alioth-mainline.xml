@@ -37,7 +37,7 @@
   <project path="vendor/mainline" name="android_vendor_mainline" remote="alioth-mainline" revision="shinkai_qpr2" />
 
   <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
-  <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" />
+  <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" revision="shinkai_qpr2" />
   <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" remote="alioth-mainline" revision="shinkai_qpr2" />
   <project path="hardware/mainline/qcom-experimental" name="android_hardware_mainline_qcom-experimental" remote="alioth-mainline" />
   <project path="hardware/mainline/xiaomi" name="android_hardware_mainline_xiaomi" remote="alioth-mainline" />
