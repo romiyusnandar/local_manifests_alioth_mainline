@@ -39,7 +39,7 @@
   <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="alioth-mainline" />
   <project path="hardware/mainline/common" name="android_hardware_mainline_common" remote="alioth-mainline" />
   <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" remote="alioth-mainline" revision="shinkai_qpr2" />
-  <project path="hardware/mainline/qcom-experimental" name="android_hardware_mainline_qcom-experimental" remote="mainline-kona" />
+  <project path="hardware/mainline/qcom-experimental" name="android_hardware_mainline_qcom-experimental" remote="alioth-mainline" />
   <project path="hardware/mainline/xiaomi" name="android_hardware_mainline_xiaomi" remote="alioth-mainline" />
   <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="alioth-mainline" />
   <project path="external/mainline-hw-deps/ModemManager" name="android_external_ModemManager" remote="alioth-mainline" />
@@ -49,12 +49,12 @@
   <project path="hardware/qcom-caf/sm8850/display/hal" name="android_hardware_qcom_display" remote="mainline-kona" revision="lineage-24.0-caf-sm8850" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_display-commonsys-intf" remote="mainline-kona" />
   <project path="device/xiaomi/alioth_mainline" name="android_device_xiaomi_alioth_mainline" remote="alioth-mainline" revision="shinkai_qpr2" />
-  <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4" />
+  <project path="kernel/mainline/sm8250-mainline" name="android_kernel_mainline_sm8250-mainline" remote="alioth-mainline" revision="alioth-v7.4-ksu" />
   <project path="vendor/qcom/opensource/camera-kernel" name="android_vendor_qcom_opensource_camera-kernel" remote="alioth-mainline" revision="alioth-7.4" />
   <project path="hardware/xiaomi" name="PixelOS-AOSP/android_hardware_xiaomi" remote="github" revision="seventeen-qpr2" />
   <project path="hardware/lineage/generic-ims" name="android_hardware_lineage_generic-ims" remote="Mainline-dep-LineageOS" />
   <project path="hardware/dolby" name="Tsaritsa-Prjkt/android_hardware_dolby" remote="github" revision="lineage-24.2" />
   <project path="vendor/xiaomi/alioth" name="android_vendor_xiaomi_alioth" remote="alioth-mainline" />
-  <project path="vendor/xiaomi/sm8250-common" name="Tsaritsa-Prjkt/android_vendor_xiaomi_sm8250-common" remote="github" revision="lineage-24.2" />
+  <project path="vendor/xiaomi/sm8250-common" name="android_vendor_xiaomi_sm8250-common" remote="alioth-mainline" />
   <project path="vendor/lineage-priv/keys" name="vendor_priv_keys" remote="romiyusnandar" revision="main" />
 </manifest>
